@@ -924,7 +924,7 @@ Answers at `/api/internal/gateway/resolve-key`.
 
 ```typescript
 // Rawbody: "text" (inline, src/transport/gateway-internal.rest.ts:140)
-type Headers = z.infer<typeof gatewayInternalHeadersSchema>; // ../contract/src/gateway-internal.schemas.ts:351
+type Headers = z.infer<typeof gatewayInternalHeadersSchema>; // ../contract/src/gateway-internal.schemas.ts:353
 ```
 
 #### `POST /api/internal/gateway/codex/refresh` · `gatewayInternalCodexRefresh`
@@ -948,7 +948,7 @@ Answers at `/api/internal/gateway/config/:vk_id`.
 interface Params {
   vk_id: string;
 }
-type Headers = z.infer<typeof gatewayInternalHeadersSchema>; // ../contract/src/gateway-internal.schemas.ts:351
+type Headers = z.infer<typeof gatewayInternalHeadersSchema>; // ../contract/src/gateway-internal.schemas.ts:353
 ```
 
 #### `GET /api/internal/gateway/changes` · `gatewayInternalChanges`
@@ -958,7 +958,7 @@ Authenticated: the Go data plane signs every call with the deployment's own gate
 Answers at `/api/internal/gateway/changes`.
 
 ```typescript
-// Query: gatewayInternalChangesQuerySchema, ../contract/src/gateway-internal.schemas.ts:361
+// Query: gatewayInternalChangesQuerySchema, ../contract/src/gateway-internal.schemas.ts:363
 interface Query {
   organization_id?: string;
   since?: string;
@@ -983,7 +983,7 @@ Authenticated: the Go data plane signs every call with the deployment's own gate
 Answers at `/api/internal/gateway/budget-bucket-spend`.
 
 ```typescript
-// Query: gatewayInternalBucketQuerySchema, ../contract/src/gateway-internal.schemas.ts:370
+// Query: gatewayInternalBucketQuerySchema, ../contract/src/gateway-internal.schemas.ts:372
 interface Query {
   budget_id?: string;
   end_user_id?: string;
