@@ -1,0 +1,148 @@
+{
+  "release": "3.32.0",
+  "previous": "3.31.0",
+  "cutAt": "2026-12-02T21:38:02+01:00",
+  "steps": [
+    {
+      "id": "prisma:20261126180000_dashboard_sidebar_order",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "dashboard",
+      "description": "Postgres schema: dashboard sidebar order"
+    },
+    {
+      "id": "prisma:20261126190000_staff_access",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "staff-access",
+      "description": "Postgres schema: staff access"
+    },
+    {
+      "id": "prisma:20261126190001_session_impersonation_expiry_index",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "auth",
+      "description": "Postgres schema: session impersonation expiry index"
+    },
+    {
+      "id": "prisma:20261126190002_trace_plan_limit_refusal",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": null,
+      "description": "Postgres schema: trace plan limit refusal"
+    },
+    {
+      "id": "prisma:20261127000000_organization_pii_redaction_model_acceptance",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "organization",
+      "description": "Postgres schema: organization pii redaction model acceptance"
+    },
+    {
+      "id": "prisma:20261127100000_staff_access_copy_ledger",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "staff-access",
+      "description": "Postgres schema: staff access copy ledger"
+    },
+    {
+      "id": "prisma:20261127100001_staff_access_copy_counterpart",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "staff-access",
+      "description": "Postgres schema: staff access copy counterpart"
+    },
+    {
+      "id": "prisma:20261127180000_retention_apply_status_shortened_by_category",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "data-retention",
+      "description": "Postgres schema: retention apply status shortened by category"
+    },
+    {
+      "id": "prisma:20261127180500_subscription_one_live_stripe_plan",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": null,
+      "description": "Postgres schema: subscription one live stripe plan"
+    },
+    {
+      "id": "prisma:20261127181000_organization_user_role_version",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "organization",
+      "description": "Postgres schema: organization user role version"
+    },
+    {
+      "id": "prisma:20261127181001_seat_request_reason",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "organization",
+      "description": "Postgres schema: seat request reason"
+    },
+    {
+      "id": "prisma:20261127181002_billing_blocked_seat_change",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": null,
+      "description": "Postgres schema: billing blocked seat change"
+    },
+    {
+      "id": "prisma:20261127181003_organization_user_last_role_change",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "organization",
+      "description": "Postgres schema: organization user last role change"
+    },
+    {
+      "id": "prisma:20261128100000_user_suspension_hold",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "user",
+      "description": "Postgres schema: user suspension hold"
+    },
+    {
+      "id": "prisma:20261128100001_account_suspension",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "account-suspension",
+      "description": "Postgres schema: account suspension"
+    },
+    {
+      "id": "prisma:20261128100002_staff_access_request_subject",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": "staff-access",
+      "description": "Postgres schema: staff access request subject"
+    },
+    {
+      "id": "prisma:20261201100000_billing_meter_checkpoint_pending_since",
+      "kind": "postgres-schema",
+      "mode": "blocking",
+      "owner": null,
+      "description": "Postgres schema: billing meter checkpoint pending since"
+    },
+    {
+      "id": "clickhouse:00136",
+      "kind": "clickhouse-schema",
+      "mode": "blocking",
+      "owner": "coding-agent",
+      "description": "ClickHouse schema: coding agent session events account"
+    },
+    {
+      "id": "clickhouse:00137",
+      "kind": "clickhouse-schema",
+      "mode": "blocking",
+      "owner": "evaluation",
+      "description": "ClickHouse schema: evaluation runs evaluator version"
+    },
+    {
+      "id": "ops:fill-queue-tenant-claims",
+      "kind": "data",
+      "mode": "background",
+      "owner": "ops",
+      "description": "Lists the queue groups claimed before each tenant's claimed-groups index existed, so a projection replay can wait on the index instead of walking Redis.",
+      "needsOldWritersGone": true
+    }
+  ]
+}
