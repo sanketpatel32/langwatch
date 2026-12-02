@@ -17746,7 +17746,8 @@
                                           "gatewayA2aTargets:manage",
                                           "opsRead:view",
                                           "opsCopy:create",
-                                          "opsSuspend:create"
+                                          "opsSuspend:create",
+                                          "models:call"
                                         ]
                                       }
                                     ]
@@ -17981,7 +17982,8 @@
                                     "gatewayA2aTargets:manage",
                                     "opsRead:view",
                                     "opsCopy:create",
-                                    "opsSuspend:create"
+                                    "opsSuspend:create",
+                                    "models:call"
                                   ]
                                 }
                               ]
@@ -18616,7 +18618,8 @@
                                                   "gatewayA2aTargets:manage",
                                                   "opsRead:view",
                                                   "opsCopy:create",
-                                                  "opsSuspend:create"
+                                                  "opsSuspend:create",
+                                                  "models:call"
                                                 ]
                                               }
                                             ]
@@ -18851,7 +18854,8 @@
                                             "gatewayA2aTargets:manage",
                                             "opsRead:view",
                                             "opsCopy:create",
-                                            "opsSuspend:create"
+                                            "opsSuspend:create",
+                                            "models:call"
                                           ]
                                         }
                                       ]
@@ -19307,7 +19311,8 @@
                                         "gatewayA2aTargets:manage",
                                         "opsRead:view",
                                         "opsCopy:create",
-                                        "opsSuspend:create"
+                                        "opsSuspend:create",
+                                        "models:call"
                                       ]
                                     }
                                   ]
