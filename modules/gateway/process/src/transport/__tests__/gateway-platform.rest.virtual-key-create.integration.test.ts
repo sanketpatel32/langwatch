@@ -152,6 +152,8 @@ async function mountedCreate(
       oneTimeReveals: oneTimeReveals ?? createApiFixture({}),
       apiKeys: createApiFixture({}),
       licensing: createApiFixture({}),
+      instantEvalJudge: createApiFixture({}),
+      dataPrivacy: createApiFixture({}),
     },
     repositories,
     config: {

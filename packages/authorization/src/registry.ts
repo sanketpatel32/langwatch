@@ -247,6 +247,11 @@ export const AUTHZ_RESOURCES = {
     actions: ["create"],
     scopes: ["platform"],
   },
+  // Calling LangWatch's own hosted models through the gateway with a LangWatch API key.
+  models: {
+    actions: ["call"],
+    scopes: ["project", "team", "organization"],
+  },
 } as const satisfies Record<
   string,
   {
